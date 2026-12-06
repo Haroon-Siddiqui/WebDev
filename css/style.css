@@ -361,8 +361,11 @@ nav a:hover
 .contactLayout
 {
     display: grid;
-    grid-template-rows: 1fr 1.3fr;
+    grid-template-rows: auto auto;
     gap: 25px;
+    background-color: rgba(16, 23, 43, 0.8);
+    padding: 25px;
+    border-radius: 24px;
     
 }
 .profileLink
@@ -390,7 +393,7 @@ nav a:hover
 .contactItem h3 {
     color: #7dcad8;
     font-size: 18px;
-    padding-bottom: 5px;
+    padding-bottom: 2px;
 }
 .contactInfo p {
     color: #D5D8E5;
@@ -399,8 +402,9 @@ nav a:hover
 }
 
 .contactItem {
-    margin-top: 50px;
-    background-color: rgba(16, 23, 43, 0.8);
+    margin-top: 5px;
+    background-color: rgba(27, 41, 64, 0.8);
+    border: 1px solid rgba(6, 186, 241, 0.3);
     border-radius: 12px;
 }
 .contactForm {
@@ -408,7 +412,7 @@ nav a:hover
     padding: 25px;
     border: 1px solid rgba(6, 186, 241, 0.596);
     border-radius: 12px;
-    padding-right: 40px;
+    
 }
 .contactForm label {
     display: block;
@@ -419,17 +423,16 @@ nav a:hover
 
 .contactForm input, .contactForm textarea 
 {
-    width: 100%;
+    width: 98%;
     padding: 12px;
     margin-bottom: 20px;
 
     background-color: rgba(16, 23, 43, 0.8);
     color: #F2EBDD;
 
-    border: 1px solid rgba(213, 216, 229, 0.2);
+    border: 1px solid rgba(45, 150, 236, 0.801);
     border-radius: 6px;
 
-    font-family: sans-serif;
     font-size: 14px;
 }
 
@@ -449,21 +452,24 @@ nav a:hover
     color: #10172B;
 
     padding: 12px 25px;
-    border: none;
+    
     border-radius: 6px;
 
-    font-size: 15px;
+    border: 1px solid #7dcad8;
+
+    font-size: 16px;
+
     cursor: pointer;
+    
     transition: 0.3s;
 }
 
 .contactForm button:hover {
     background-color: #7dcad8;
     transform: translateY(-3px);
+
+    border: 1px solid #ec1165;
 }
-
-
-
 
 
 
